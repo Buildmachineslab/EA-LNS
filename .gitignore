@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.o
+*.so
+*.out
+*.smart
+build/
+figures/
+.DS_Store
+.pytest_cache/
+.venv/
